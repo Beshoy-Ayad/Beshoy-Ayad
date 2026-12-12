@@ -18,7 +18,7 @@
 | Repository | What it is |
 | --- | --- |
 | [PhoneCheck](https://github.com/Beshoy-Ayad/PhoneCheck) | Android app that runs a full hardware diagnostic on a phone and returns a pass or fail report |
-| [mail_signature](https://github.com/Beshoy-Ayad/mail_signature) | PowerShell and VBScript that builds a standard Outlook signature from Active Directory attributes |
+| [outlook-signature-automation](https://github.com/Beshoy-Ayad/outlook-signature-automation) | VBScript and PowerShell that build a standard Outlook signature from Active Directory attributes |
 | [modern-menu](https://github.com/Beshoy-Ayad/modern-menu) | Restaurant menu app built with React, Vite and Tailwind CSS |
 | [E-Learning-Analysis-](https://github.com/Beshoy-Ayad/E-Learning-Analysis-) | E-learning market analysis in SQL, R, Python and Tableau |
 | [udagram-aws-app](https://github.com/Beshoy-Ayad/udagram-aws-app) | Full-stack Udagram application deployed to AWS with CircleCI |
