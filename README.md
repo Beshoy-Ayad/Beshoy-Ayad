@@ -1,3 +1,7 @@
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:1f6feb&height=200&section=header&text=Beshoy%20Ayad&fontSize=50&fontColor=ffffff&desc=IT%20Infrastructure%20%26%20Systems%20Manager&descAlignY=62&descSize=18" width="100%" alt="Beshoy Ayad, IT Infrastructure and Systems Manager" />
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=3000&pause=900&color=58A6FF&center=true&vCenter=true&width=720&lines=Windows+Server+and+Active+Directory;PowerShell+automation;Virtualisation%2C+backup+and+DR;Retail+infrastructure+across+~40+branches" alt="Windows Server and Active Directory, PowerShell automation, virtualisation backup and DR, retail infrastructure across 40 branches" />
+
 ### Hi, I'm Beshoy
 
 **IT Infrastructure & Systems Manager** - Cairo, Egypt
@@ -25,3 +29,12 @@
 | [alx-system_engineering-devops](https://github.com/Beshoy-Ayad/alx-system_engineering-devops) | Linux and sysadmin fundamentals: shell, SSH, web servers, load balancing, firewalls, MySQL, monitoring |
 
 **Contact:** [LinkedIn](https://www.linkedin.com/in/beshoy-ayad/) - Beshoy.Ayad@gmail.com
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=Beshoy-Ayad&show_icons=true&theme=github_dark&hide_border=true&count_private=true" height="165" alt="Beshoy Ayad's GitHub stats" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Beshoy-Ayad&layout=compact&theme=github_dark&hide_border=true" height="165" alt="Most used languages" />
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=Beshoy-Ayad&theme=github-dark-blue&hide_border=true" height="165" alt="Contribution streak" />
+</p>
