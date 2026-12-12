@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="854" height="200" viewBox="0 0 854 200" role="img" aria-label="Beshoy Ayad, IT Infrastructure and Systems Manager">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#0d1117"/>
+      <stop offset="100%" stop-color="#1f6feb"/>
+    </linearGradient>
+    <linearGradient id="sheen" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#ffffff" stop-opacity="0.12"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+    </linearGradient>
+    <style>
+      .sheen { animation: sweep 9s linear infinite; }
+      @keyframes sweep {
+        0%   { transform: translateX(-600px); }
+        100% { transform: translateX(900px); }
+      }
+      .name { font-family: 'Segoe UI', -apple-system, Roboto, Helvetica, Arial, sans-serif; font-size: 46px; font-weight: 700; fill: #ffffff; }
+      .role { font-family: 'Segoe UI', -apple-system, Roboto, Helvetica, Arial, sans-serif; font-size: 17px; fill: #9fb6d4; letter-spacing: 1.5px; }
+      .dot  { animation: pulse 3s ease-in-out infinite; }
+      @keyframes pulse { 0%,100% { opacity: 1; } 50% { opacity: 0.25; } }
+    </style>
+    <clipPath id="frame"><rect width="854" height="200" rx="0"/></clipPath>
+  </defs>
+
+  <g clip-path="url(#frame)">
+    <rect width="854" height="200" fill="url(#bg)"/>
+    <rect class="sheen" x="-300" y="-40" width="300" height="280" fill="url(#sheen)"/>
+    <circle class="dot" cx="792" cy="48" r="5" fill="#58a6ff"/>
+  </g>
+
+  <text class="name" x="48" y="96">Beshoy Ayad</text>
+  <text class="role" x="50" y="130">IT INFRASTRUCTURE &amp; SYSTEMS MANAGER</text>
+
+  <path d="M0 168 C 140 148, 260 190, 400 176 C 540 162, 660 196, 854 172 L854 200 L0 200 Z" fill="#0d1117" opacity="0.55"/>
+</svg>
