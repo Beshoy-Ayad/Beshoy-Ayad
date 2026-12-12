@@ -21,7 +21,7 @@
 | [mail_signature](https://github.com/Beshoy-Ayad/mail_signature) | PowerShell and VBScript that builds a standard Outlook signature from Active Directory attributes |
 | [modern-menu](https://github.com/Beshoy-Ayad/modern-menu) | Restaurant menu app built with React, Vite and Tailwind CSS |
 | [E-Learning-Analysis-](https://github.com/Beshoy-Ayad/E-Learning-Analysis-) | E-learning market analysis in SQL, R, Python and Tableau |
-| [Full_Stalk](https://github.com/Beshoy-Ayad/Full_Stalk) | Full-stack Udagram application deployed to AWS with CircleCI |
+| [udagram-aws-app](https://github.com/Beshoy-Ayad/udagram-aws-app) | Full-stack Udagram application deployed to AWS with CircleCI |
 | [alx-system_engineering-devops](https://github.com/Beshoy-Ayad/alx-system_engineering-devops) | Linux and sysadmin fundamentals: shell, SSH, web servers, load balancing, firewalls, MySQL, monitoring |
 
 **Contact:** [LinkedIn](https://www.linkedin.com/in/beshoy-ayad/) - Beshoy.Ayad@gmail.com
