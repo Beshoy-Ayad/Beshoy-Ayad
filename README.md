@@ -1,4 +1,4 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:1f6feb&height=200&section=header&text=Beshoy%20Ayad&fontSize=50&fontColor=ffffff&desc=IT%20Infrastructure%20%26%20Systems%20Manager&descAlignY=62&descSize=18" width="100%" alt="Beshoy Ayad, IT Infrastructure and Systems Manager" />
+<img src="assets/banner.svg" width="100%" alt="Beshoy Ayad, IT Infrastructure and Systems Manager" />
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=3000&pause=900&color=58A6FF&center=true&vCenter=true&width=720&lines=Windows+Server+and+Active+Directory;PowerShell+automation;Virtualisation%2C+backup+and+DR;Retail+infrastructure+across+~40+branches" alt="Windows Server and Active Directory, PowerShell automation, virtualisation backup and DR, retail infrastructure across 40 branches" />
 
